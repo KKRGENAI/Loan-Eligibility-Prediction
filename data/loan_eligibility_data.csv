@@ -1,0 +1,72 @@
+applicant_income,coapplicant_income,credit_score,existing_debt,loan_amount,loan_term_months,employment_years,dependents,married,self_employed,education,property_area,loan_eligible
+7200,1800,735,900,185000,360,6,1,Yes,No,Graduate,Urban,Yes
+3900,0,610,1200,150000,360,2,0,No,No,Graduate,Rural,No
+8500,2500,760,1000,210000,360,8,2,Yes,No,Graduate,Semiurban,Yes
+2800,1200,580,1500,125000,360,1,1,Yes,Yes,Not Graduate,Rural,No
+6200,1600,710,700,165000,240,5,0,Yes,No,Graduate,Urban,Yes
+4300,900,640,1300,140000,360,3,2,Yes,No,Not Graduate,Semiurban,No
+9500,3000,790,1100,260000,360,10,1,Yes,Yes,Graduate,Urban,Yes
+5100,0,675,900,135000,300,4,0,No,No,Graduate,Semiurban,Yes
+3600,700,600,1600,115000,360,2,3,Yes,No,Not Graduate,Rural,No
+7800,2200,745,950,195000,360,7,2,Yes,No,Graduate,Urban,Yes
+4700,500,625,1450,130000,360,3,1,No,Yes,Graduate,Rural,No
+6800,1500,725,800,175000,240,6,0,Yes,No,Graduate,Semiurban,Yes
+3200,0,590,1000,95000,360,1,0,No,No,Not Graduate,Urban,No
+8900,2800,775,1300,240000,360,9,2,Yes,No,Graduate,Semiurban,Yes
+5600,1000,690,850,155000,300,5,1,Yes,No,Graduate,Urban,Yes
+4100,600,615,1350,125000,360,2,2,Yes,No,Graduate,Rural,No
+7600,2000,750,700,205000,360,8,0,Yes,Yes,Graduate,Urban,Yes
+3000,300,570,1100,100000,360,1,1,No,No,Not Graduate,Rural,No
+6400,1800,705,950,170000,300,6,2,Yes,No,Graduate,Semiurban,Yes
+5200,800,665,1250,160000,360,4,3,Yes,No,Graduate,Urban,No
+9800,3500,805,1000,275000,360,11,1,Yes,No,Graduate,Urban,Yes
+4500,0,650,700,120000,240,4,0,No,No,Graduate,Semiurban,Yes
+3700,1000,605,1400,130000,360,2,2,Yes,Yes,Not Graduate,Rural,No
+7000,1700,730,850,190000,360,7,1,Yes,No,Graduate,Urban,Yes
+5900,1300,695,900,150000,300,5,0,Yes,No,Graduate,Semiurban,Yes
+3350,400,585,1200,105000,360,1,1,No,No,Not Graduate,Rural,No
+8200,2400,765,950,225000,360,9,2,Yes,Yes,Graduate,Urban,Yes
+4800,1000,645,1150,145000,360,3,1,Yes,No,Graduate,Semiurban,No
+6100,1500,700,650,160000,240,5,0,Yes,No,Graduate,Urban,Yes
+2600,0,560,900,90000,360,0,0,No,No,Not Graduate,Rural,No
+9300,3200,785,1200,255000,360,10,3,Yes,No,Graduate,Semiurban,Yes
+5500,700,680,1050,155000,360,4,2,Yes,No,Graduate,Urban,Yes
+4200,900,620,1500,145000,360,2,1,No,Yes,Graduate,Rural,No
+7400,2100,740,800,200000,300,7,0,Yes,No,Graduate,Urban,Yes
+3450,500,595,1250,110000,360,1,2,Yes,No,Not Graduate,Rural,No
+6600,1400,715,750,175000,240,6,1,Yes,No,Graduate,Semiurban,Yes
+5000,600,660,1300,150000,360,3,2,Yes,No,Graduate,Urban,No
+8750,2600,770,950,230000,360,8,1,Yes,Yes,Graduate,Urban,Yes
+3950,0,625,850,105000,300,3,0,No,No,Graduate,Semiurban,Yes
+3150,800,575,1350,115000,360,1,1,Yes,No,Not Graduate,Rural,No
+7900,1900,755,900,205000,360,8,2,Yes,No,Graduate,Semiurban,Yes
+4650,700,635,1400,138000,360,3,1,No,No,Graduate,Rural,No
+6900,1600,720,1000,180000,300,6,0,Yes,No,Graduate,Urban,Yes
+2850,400,565,1150,98000,360,1,0,No,Yes,Not Graduate,Rural,No
+9100,3000,795,1100,250000,360,10,2,Yes,No,Graduate,Urban,Yes
+5700,900,685,900,145000,240,4,1,Yes,No,Graduate,Semiurban,Yes
+4050,600,610,1550,132000,360,2,3,Yes,No,Not Graduate,Rural,No
+7300,2000,735,850,198000,360,7,1,Yes,Yes,Graduate,Urban,Yes
+6000,1000,700,1200,165000,360,5,2,Yes,No,Graduate,Semiurban,Yes
+3500,200,590,1300,108000,360,1,0,No,No,Not Graduate,Rural,No
+8400,2700,780,900,235000,300,9,1,Yes,No,Graduate,Urban,Yes
+4900,800,655,1000,135000,300,4,1,Yes,No,Graduate,Semiurban,Yes
+3750,900,600,1450,120000,360,2,2,Yes,Yes,Not Graduate,Rural,No
+7100,1600,725,750,188000,240,6,0,Yes,No,Graduate,Urban,Yes
+5300,500,670,1350,158000,360,4,3,Yes,No,Graduate,Rural,No
+9700,3300,800,1050,270000,360,11,2,Yes,Yes,Graduate,Urban,Yes
+4400,700,630,900,118000,300,3,0,No,No,Graduate,Semiurban,Yes
+3250,0,580,1150,100000,360,1,1,No,No,Not Graduate,Rural,No
+7600,2300,745,950,210000,360,8,1,Yes,No,Graduate,Semiurban,Yes
+5150,1000,665,1400,165000,360,4,2,Yes,No,Graduate,Urban,No
+8800,2500,775,1000,245000,360,9,0,Yes,No,Graduate,Urban,Yes
+2950,300,570,1200,102000,360,0,1,No,Yes,Not Graduate,Rural,No
+6250,1500,705,800,168000,240,5,1,Yes,No,Graduate,Semiurban,Yes
+4550,600,640,1250,142000,360,3,2,Yes,No,Graduate,Rural,No
+8100,2100,760,900,215000,300,8,0,Yes,Yes,Graduate,Urban,Yes
+3400,500,585,1350,112000,360,1,2,No,No,Not Graduate,Rural,No
+6750,1700,715,850,178000,360,6,1,Yes,No,Graduate,Semiurban,Yes
+5850,1200,690,1000,152000,300,5,0,Yes,No,Graduate,Urban,Yes
+4000,800,615,1500,128000,360,2,1,Yes,No,Graduate,Rural,No
+9400,3100,790,1150,260000,360,10,2,Yes,No,Graduate,Urban,Yes
+
